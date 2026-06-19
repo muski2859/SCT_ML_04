@@ -1,0 +1,26 @@
+
+hand-gesture-recognition/
+│
+├── README.md                    ← project description
+├── requirements.txt             ← dependencies
+│
+├── notebooks/
+│   └── hand_gesture_recognition.ipynb  ← your full Colab notebook
+│
+├── models/
+│   ├── gesture_webcam_model.keras      ← your trained model
+│   └── webcam_label_classes.npy        ← class labels
+│
+├── src/
+│   ├── collect_data.py          ← data collection script
+│   ├── train.py                 ← training script
+│   └── predict.py               ← prediction script
+│
+├── sample_images/               ← few sample gesture photos
+│   ├── palm.jpg
+│   ├── fist.jpg
+│   └── thumbs_up.jpg
+│
+└── results/
+    ├── accuracy_plot.png        ← training curves
+    └── confusion_matrix.png     ← confusion matrix
